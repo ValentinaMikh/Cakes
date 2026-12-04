@@ -1,0 +1,6 @@
+
+#collection .catalog-filling-switch .fill-item:not(.is-all){flex:1 0 300px;min-width:300px;}
+#collection .catalog-filling-switch .fill-item .fill-subtitle{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;text-overflow:ellipsis;max-height:2.8em;font:400 14px/1.4 Ubuntu,Arial,sans-serif;}
+#collection .catalog-filling-switch .fill-item.is-all .fill-title,#collection .catalog-filling-switch .fill-item.is-all[aria-pressed="false"] .fill-title,#collection .catalog-filling-switch .fill-item.is-all[aria-pressed="true"] .fill-title{border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;color:var(--campaign);padding:0;min-height:0;border-radius:0;}
+#collection .catalog-filling-switch .fill-item.is-all{box-shadow:none!important;outline:none;border:0;border-right:1px solid #ececec;}
+#collection .catalog-filling-switch .fill-item.is-all:focus-visible{outline:2px solid var(--campaign);outline-offset:-4px;}

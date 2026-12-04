@@ -1,0 +1,5 @@
+
+html[data-heading-font] h3,html h3{line-height:1.2!important}
+.catalogcard .card-actions{width:100%;align-self:stretch;box-sizing:border-box;justify-content:space-between}
+.catalogcard .card-actions .purchaseMeta{margin-left:auto;text-align:right;align-items:flex-end}
+@media(max-width:590px){.catalogcard .card-actions .purchaseMeta{margin-left:auto}}

@@ -1,0 +1,5 @@
+
+/* Minimum 16px between headings and adjacent copy, all Dev Mode variants. */
+html body :is(h1,h2,h3,h4,h5,h6):has(+ :is(p,.subtitle,.sub,.flavour,.lead,.desc)) { margin-bottom: 16px !important; }
+html body :is(h1,h2,h3,h4,h5,h6) + :is(p,.subtitle,.sub,.flavour,.lead,.desc) { margin-top: 0 !important; }
+html body .craft-facts h3 { margin-bottom: 16px !important; }

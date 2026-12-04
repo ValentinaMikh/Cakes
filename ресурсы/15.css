@@ -1,0 +1,5 @@
+/* Catalog filter proximity: shared in both Dev Mode spacing variants. */
+html body #collection .priceNote{margin:24px 0 0!important;text-align:center;}
+html body #collection .shelf-bar{margin-top:0!important;margin-bottom:0!important;}
+html body #collection #fillingFilters:not([hidden]){margin-top:16px!important;margin-bottom:0!important;}
+html body #collection #cards{margin-top:48px!important;}

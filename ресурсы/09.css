@@ -1,0 +1,3 @@
+
+.taste[data-taste="Шварцвальд"] img {transform:scale(1.2);transform-origin:center;}
+.taste[data-taste="Шварцвальд"]:hover img {transform:scale(1.254);}

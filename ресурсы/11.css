@@ -1,0 +1,12 @@
+
+#collection .catalog-filling-switch{display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;align-items:stretch;border-radius:20px;}
+#collection .catalog-filling-switch[hidden]{display:none;}
+#collection .catalog-filling-switch .fill-item{flex:1 0 220px;min-width:200px;min-height:96px;padding:16px;gap:12px;box-sizing:border-box;white-space:normal;}
+#collection .catalog-filling-switch .fill-thumb{width:64px;height:64px;flex:0 0 64px;border-radius:16px;}
+#collection .catalog-filling-switch .fill-copy{flex:1;min-width:0;gap:4px;}
+#collection .catalog-filling-switch .fill-title{font:500 16px/1.2 Ubuntu,Arial,sans-serif;letter-spacing:normal;overflow-wrap:break-word;}
+#collection .catalog-filling-switch .fill-subtitle{font:400 14px/1.4 Ubuntu,Arial,sans-serif;overflow-wrap:break-word;}
+#collection .catalog-filling-switch .fill-item.is-all{flex:0 0 auto;min-width:0;width:96px;aspect-ratio:1;flex-direction:column;justify-content:center;gap:8px;align-self:stretch;padding:12px;}
+#collection .catalog-filling-switch .fill-item.is-all .fill-copy{flex:none;}
+#collection .catalog-filling-switch .fill-item.is-all .fill-title{font:500 16px/1.2 Ubuntu,Arial,sans-serif;background:none;color:var(--campaign);border:0;min-height:0;padding:0;}
+#collection .catalog-filling-switch .fill-item.is-all svg{width:24px;height:24px;flex:none;}

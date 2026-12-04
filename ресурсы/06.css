@@ -1,0 +1,25 @@
+
+html[data-spacing="new"]{--section:80px;--grid:16px;--heading-outer:48px}
+html[data-spacing="new"] .wrap{padding-block:80px}
+html[data-spacing="new"] .patisserie+.tasting,html[data-spacing="new"] .seasonal+.stories{padding-top:80px}
+html[data-spacing="new"] .hero-copy{padding-block:96px}
+html[data-spacing="new"] .sectionhead{gap:16px;margin-bottom:48px}
+html[data-spacing="new"] .sectionhead h2{margin:0}
+html[data-spacing="new"] .sectionhead>p{margin:0}
+html[data-spacing="new"] :is(.patisserie,.seasonal,.how) h2{margin:16px 0 0}
+html[data-spacing="new"] :is(.patisserie .craft-intro,.seasonIntro,.how .wrap>p){margin:16px 0 48px}
+html[data-spacing="new"] :is(.tasting,.offers,.stories) h2{margin:16px 0 48px}
+html[data-spacing="new"] .hero-copy h1{margin:16px 0}
+html[data-spacing="new"] .heroMeta{margin-bottom:32px}
+html[data-spacing="new"] :is(.grid,#cards,.decor-grid,.storygrid,.duo,.giftpair,.seasonProducts,.tasting-grid,.design-rail){column-gap:16px;row-gap:16px}
+html[data-spacing="new"] :is(#cards,.decor-grid,.storygrid){row-gap:48px}
+html[data-spacing="new"] :is(.productInfo,.seasonCopy,.giftpair article>div){padding:16px}
+html[data-spacing="new"] :is(.productInfo .flavour,.seasonCopy p,.giftpair p,.storygrid p){margin-bottom:24px}
+html[data-spacing="new"] :is(.shelf-bar,.filterrow,.design-picker){margin-bottom:32px}
+html[data-spacing="new"] :is(.more,.seasonAll){margin-top:32px}
+html[data-spacing="new"] .seasonAll{margin-bottom:48px}
+html[data-spacing="new"] .craft-spread{gap:48px}
+html[data-spacing="new"] .craft-facts{gap:32px}
+@media(max-width:900px){html[data-spacing="new"] .wrap,html[data-spacing="new"] .hero-copy{padding-block:64px}html[data-spacing="new"] .patisserie+.tasting,html[data-spacing="new"] .seasonal+.stories{padding-top:64px}}
+@media(max-width:600px){html[data-spacing="new"] .wrap,html[data-spacing="new"] .hero-copy{padding-block:48px}html[data-spacing="new"] .patisserie+.tasting,html[data-spacing="new"] .seasonal+.stories{padding-top:48px}html[data-spacing="new"] .sectionhead{gap:12px;margin-bottom:32px}html[data-spacing="new"] :is(.tasting,.offers,.stories) h2{margin-bottom:32px}html[data-spacing="new"] :is(.patisserie .craft-intro,.seasonIntro,.how .wrap>p){margin-bottom:32px}html[data-spacing="new"] :is(#cards,.decor-grid,.storygrid){row-gap:32px}html[data-spacing="new"] .productInfo{padding:16px 0 0}}
+#dev-spacing-options{margin-top:16px!important}

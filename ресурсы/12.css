@@ -1,0 +1,5 @@
+
+.productInfo button.addDecor{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 16px;border:1px solid currentColor;border-radius:999px;background:transparent;color:var(--campaign);text-decoration:none;font:500 14px/1.4 Ubuntu,Arial,sans-serif;width:fit-content;max-width:100%;box-sizing:border-box;cursor:pointer;}
+.productInfo button.addDecor:hover{background:#172a2214;text-decoration:none}
+.productInfo button.addDecor[aria-pressed="true"]{background:#172a2214}
+.productInfo button.addDecor:focus-visible{outline:2px solid currentColor;outline-offset:3px}

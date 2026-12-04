@@ -1,0 +1,4 @@
+/* Shared eyebrow-to-heading rhythm, matching tasting section. */
+html body .over:has(+ :is(h1,h2,h3,h4,h5,h6)){margin-bottom:0!important;}
+html body .over + :is(h1,h2,h3,h4,h5,h6){margin-top:8px!important;}
+html[data-spacing="new"] body .over + :is(h1,h2,h3,h4,h5,h6){margin-top:16px!important;}
