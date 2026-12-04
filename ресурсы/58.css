@@ -1,0 +1,42 @@
+/* One catalog button size, whether the action previews a cake or opens its product page. */
+html[data-site-design] body #home #collection .card-actions :is(button.productLink,a.productLink){display:inline-flex;align-items:center;justify-content:center;gap:8px;box-sizing:border-box;inline-size:176px;max-inline-size:100%;min-height:48px;padding:12px 16px;font-family:inherit;font-size:14px;font-weight:500;line-height:1.4;white-space:nowrap;text-decoration:none}
+html[data-site-design] body #home #collection .card-actions .productLink .icon-arrow{width:16px;height:16px;flex-shrink:0}
+.catalog-boundary,.offers-boundary{width:100%;min-width:0;background:var(--paper)}
+.catalog-surface{width:100%;min-width:0;background:var(--paper)}
+@layer balance-radius-system {
+ html[data-site-design=balance] #home>.catalog-boundary,html[data-site-design=balance] #home>.offers-boundary{background:var(--ground)!important}
+ html[data-site-design=balance] #home>.catalog-boundary>.catalog-surface{border-radius:0 0 var(--r-56) var(--r-56)!important;background:var(--paper)!important}
+}
+@media(max-width:700px){
+ /* Fix track sizing and aspect-ratio minimums, rather than only clipping the page. */
+ html[data-site-design] body #home>.patisserie .craft-spread{display:grid!important;grid-template-columns:minmax(0,1fr)!important;min-width:0!important;width:100%!important;max-width:100%!important}
+ html[data-site-design] body #home>.patisserie .craft-frame{position:relative;grid-column:auto!important;grid-row:auto!important;min-width:0!important;width:100%!important;max-width:100%!important;min-height:0!important;height:auto!important;aspect-ratio:4/3;justify-self:stretch}
+ html[data-site-design] body #home>.patisserie .craft-frame>img,html[data-site-design] body #home>.patisserie .craft-frame video{width:100%;height:100%;max-width:100%;object-fit:cover}
+ html[data-site-design] body #home .ng-video-mark{left:auto;right:8px;top:8px;max-width:calc(100% - 16px);min-width:0;padding:8px;white-space:normal;overflow-wrap:anywhere;line-height:1.4}
+ html[data-site-design] body #home .ng-video-mark svg{flex-shrink:0}
+ html[data-site-design] body #home :is(.grid,.craft-spread,.craft-facts,.giftpair,.seasonProducts){min-width:0}
+ html[data-site-design] body #home :is(.grid,.craft-spread,.craft-facts,.giftpair,.seasonProducts)>*{min-width:0;max-width:100%}
+ html[data-site-design] body #home :is(img,video){max-width:100%}
+ /* The gift cards use the exact same vertical product-card structure as cake pops. */
+ html[data-site-design] body #home #additions .giftpair{grid-template-columns:minmax(0,1fr);width:100%;max-width:100%}
+ html[data-site-design] body #home #additions .giftpair article{display:flex;flex-direction:column;align-items:stretch;min-width:0}
+ html[data-site-design] body #home #additions .giftpair article>.productPhoto{display:block;width:100%;height:auto;min-height:0;aspect-ratio:1/1;overflow:hidden;padding:0}
+ html[data-site-design] body #home #additions .giftpair article>.productPhoto>img{display:block;position:static;width:100%;height:100%;min-height:0;aspect-ratio:auto;object-fit:cover}
+ html[data-site-design] body #home #additions .giftpair article>.productPhoto>.giftArt{object-fit:contain;background:var(--ground)}
+ html[data-site-design] body #home #additions .giftpair article>.productInfo{padding:16px 0 0!important;align-items:flex-start;justify-content:flex-start;text-align:left;width:100%}
+ html[data-site-design] body #home #additions .giftpair article .productInfo>h3{margin:8px 0!important}
+ html[data-site-design] body #home #additions .giftpair article .flavour{margin:0 0 24px;font-size:14px;line-height:1.5}
+ html[data-site-design] body #home #additions .giftpair .purchaseMeta{display:flex;flex-direction:row;align-items:baseline;text-align:left;gap:12px;margin:0!important}
+ html[data-site-design] body #home #additions .giftpair .card-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;flex-wrap:wrap}
+ html[data-site-design] body #home #collection .card-actions :is(button.productLink,a.productLink){inline-size:100%;min-height:48px;padding:12px;font-size:12px}
+ html[data-site-design] body #home #collection .card-actions .productLink .icon-arrow{width:14px;height:14px}
+}
+@media(max-width:700px){
+ html[data-site-design] body #home #additions :is(.seasonProducts,.giftpair) article>.productInfo{padding:16px 0 0!important}
+ html[data-site-design] body #home #additions :is(.seasonProducts,.giftpair) article>.productInfo>h3{margin:8px 0 16px!important}
+ html[data-site-design] body #home #additions :is(.seasonProducts,.giftpair) article>.productInfo>.flavour{margin:0 0 24px}
+}
+/* Gift cards share the white surface of the neighboring seasonal products. */
+html[data-site-design] body #home #additions .giftpair>article{background:transparent!important}
+html[data-site-design] body #home #additions .giftpair article>.productPhoto>.giftArt{background:transparent!important}
+html[data-site-design] body #home #additions .giftpair :is(.productPhoto,.giftArt){background:transparent!important}

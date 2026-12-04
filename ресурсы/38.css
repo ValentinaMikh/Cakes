@@ -1,0 +1,14 @@
+
+html[data-site-design=editorial] #home .storygrid a,
+html[data-site-design=editorial] #home .storygrid .storyPhoto,
+html[data-site-design=editorial] #home .storygrid .story-media,
+html[data-site-design=editorial] #home .storygrid figure,
+html[data-site-design=editorial] #home .storygrid picture,
+html[data-site-design=editorial] #home .storygrid img{
+  border-radius:0 !important;
+  clip-path:none !important;
+  -webkit-clip-path:none !important;
+}
+html[data-site-design=editorial] #home .storygrid a{
+  overflow:visible !important;
+}

@@ -1,0 +1,5 @@
+
+html:not([data-site-design="editorial"]) #atelier #constructor-entry{grid-template-columns:1fr 1fr;align-items:stretch}
+html:not([data-site-design="editorial"]) #atelier .constructor-banner-photo{display:flex;align-items:center;justify-content:center;min-width:0;padding:24px 32px;overflow:hidden}
+html:not([data-site-design="editorial"]) #atelier .constructor-banner-photo img{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;box-sizing:border-box;padding:24px 48px;transform:none;object-fit:contain;object-position:center;background:transparent}
+@media(max-width:640px){html:not([data-site-design="editorial"]) #atelier #constructor-entry{grid-template-columns:1fr}html:not([data-site-design="editorial"]) #atelier .constructor-banner-photo img{padding:16px 24px}}

@@ -1,0 +1,19 @@
+/* Mobile layouts stay inside the viewport; choice lists wrap instead of scrolling sideways. */
+@media(max-width:700px){
+ html,body{max-width:100%;overflow-x:hidden}
+ @supports(overflow:clip){html,body{overflow-x:clip}}
+ body>header,body>main,body>footer,#constructor-page,#cv-app{min-width:0;max-width:100%}
+ #home :is(.wrap,.grid,.builder,.craft-spread,.craft-facts,.storygrid,.duo,.giftpair,.seasonProducts),#cv-app :is(.cv-atelier,.cv-atelier-media,.cv-controls,.cv-table,.cv-table-controls,.cv-visuals,.cv-base-grid,.cv-design-grid,.cv-summary){min-width:0;max-width:100%}
+ #home :is(.grid,.craft-spread,.craft-facts,.storygrid,.duo,.giftpair,.seasonProducts)>*,#cv-app :is(.cv-atelier,.cv-visuals,.cv-base-grid,.cv-design-grid,.cv-summary)>*{min-width:0}
+ #home :is(h1,h2,h3,p,a,button),#cv-app :is(h2,h3,p,a,button,figcaption){overflow-wrap:anywhere}
+ #constructor-page[data-variant] #cv-app .cv-preview-thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:100%;overflow:visible;gap:10px}
+ #constructor-page[data-variant] #cv-app .cv-preview-thumbs button,#constructor-page[data-variant] #cv-app .cv-preview-thumbs button[data-cv-focus="photo:both"]{width:100%;max-width:none;min-width:0;white-space:normal}
+ #constructor-page[data-variant] #cv-app .cv-preview-thumbs button span{min-width:0;overflow-wrap:anywhere}
+ #constructor-page[data-variant] #cv-app .cv-tabs{width:100%;overflow:visible}
+ #constructor-page[data-variant] #cv-app .cv-tabs button{min-width:0;padding-inline:8px;white-space:normal;overflow-wrap:anywhere}
+ #collection #ng-filter-layout,#collection .ng-dd,#collection .ng-dd-trigger{min-width:0;max-width:100%;width:100%}
+ #collection .ng-dd-trigger strong{min-width:0;white-space:normal;overflow-wrap:anywhere}
+ html:not([data-filter-layout=dropdown]) #collection .catalog-filling-switch{grid-template-columns:minmax(0,1fr);flex-wrap:wrap;width:100%;max-width:100%;overflow-x:hidden}
+ #collection .catalog-filling-switch .fill-item,#collection .catalog-filling-switch .fill-item:not(.is-all){min-width:0;max-width:100%;width:100%;flex:1 1 100%}
+ #collection .catalog-filling-switch .fill-copy{min-width:0;overflow-wrap:anywhere}
+}

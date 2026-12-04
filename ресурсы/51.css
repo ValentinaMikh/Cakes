@@ -1,0 +1,6 @@
+/* Filled actions have no decorative border; keyboard focus remains a separate outline. */
+body :is(.ctas button,a.button,button.wine,button.cp-order,button.cv-order,#open-constructor,#basket button,#dev-toggle),
+body #cv-app #decor button.addDecor,
+body .chips button[aria-pressed=true],
+body #cakeFilters button[aria-pressed=true],
+body #cv-app .cv-steps button[aria-current=step]{border:0!important}

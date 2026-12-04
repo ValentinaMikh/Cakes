@@ -1,0 +1,11 @@
+
+html[data-site-design=editorial] #home .storygrid a,
+html[data-site-design=editorial] #home .storygrid img,
+html[data-site-design=editorial] #home .storygrid picture,
+html[data-site-design=editorial] #home .storygrid figure,
+html[data-site-design=editorial] #home .storyPhoto,
+html[data-site-design=editorial] #home .story-media,
+html[data-site-design=editorial] #home .editorial-card-media,
+html[data-site-design=editorial] #home .editorial-card img{
+  border-radius:0!important;
+}

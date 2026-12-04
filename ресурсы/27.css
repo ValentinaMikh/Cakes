@@ -1,0 +1,9 @@
+
+#atelier #constructor-entry{background:#1b2922;grid-template-columns:55% 45%;padding:0;gap:0;min-height:0;aspect-ratio:2048/741;border-radius:24px;align-items:stretch;overflow:hidden}
+#atelier .constructor-banner-copy{padding:clamp(32px,4.7vw,68px);justify-content:center;position:relative;z-index:1}
+#atelier .constructor-banner-copy h2{text-wrap:initial;line-height:.8;max-width:none}
+#atelier .constructor-banner-copy p{max-width:620px;margin:24px 0 32px!important}
+#atelier .constructor-banner-photo{min-height:0;border-radius:0;overflow:hidden;position:relative;background:transparent}
+#atelier .constructor-banner-photo img{position:absolute;inset:auto;top:2%;left:50%;width:82%;height:auto;max-height:none;max-width:none;transform:translateX(-50%);object-fit:contain;border-radius:0;background:transparent}
+@media(max-width:1100px){#atelier #constructor-entry{aspect-ratio:auto;min-height:420px}#atelier .constructor-banner-copy{padding:32px}#atelier .constructor-banner-photo img{width:96%;top:5%}}
+@media(max-width:640px){#atelier #constructor-entry{grid-template-columns:1fr;min-height:0;aspect-ratio:auto;padding:0;gap:0;border-radius:16px}#atelier .constructor-banner-copy{padding:32px 24px}#atelier .constructor-banner-photo{aspect-ratio:5/4}#atelier .constructor-banner-photo img{width:76%;top:0}}

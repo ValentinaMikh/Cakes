@@ -1,0 +1,21 @@
+/* Salon-wide invariant: square action controls, including dynamically rendered cards and dialogs. */
+html[data-site-design=salon] body :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset]),
+html[data-site-design=salon] body :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset])::before,
+html[data-site-design=salon] body :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset])::after,
+html[data-site-design=salon] body #home :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset]),
+html[data-site-design=salon] body #home :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset])::before,
+html[data-site-design=salon] body #home :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset])::after,
+html[data-site-design=salon] body #constructor-page #cv-app :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset]),
+html[data-site-design=salon] body #constructor-page #cv-app :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset])::before,
+html[data-site-design=salon] body #constructor-page #cv-app :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset])::after,
+html[data-site-design=salon] body #detail :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset]),
+html[data-site-design=salon] body #detail :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset])::before,
+html[data-site-design=salon] body #detail :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset])::after,
+html[data-site-design=salon] body #dev-mode :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset]),
+html[data-site-design=salon] body #dev-mode :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset])::before,
+html[data-site-design=salon] body #dev-mode :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset])::after,
+html[data-site-design=salon] body #home .storygrid strong{border-radius:0!important;border-start-start-radius:0!important;border-start-end-radius:0!important;border-end-start-radius:0!important;border-end-end-radius:0!important}
+html[data-site-design=salon] #constructor-page[data-variant]{--cv-control-radius:0px}
+
+html[data-site-design=salon] body #home :is(#collection,#atelier,#decor,#gifts,#additions,#how,.tasting,.stories,.patisserie,.hero) :is(button,a,[role=button],input[type=button],input[type=submit],input[type=reset]){border-radius:0!important}
+html[data-site-design=salon] body #constructor-page #cv-app #decor :is(button,a,[role=button]){border-radius:0!important}

@@ -1,0 +1,1 @@
+body > header{max-width:none;width:100%;box-sizing:border-box;padding-inline:max(var(--page),calc((100% - 1440px)/2 + var(--page)));background:#fff}#atelier,#cakeFilters{scroll-margin-top:96px}@media(max-width:640px){#atelier,#cakeFilters{scroll-margin-top:80px}}

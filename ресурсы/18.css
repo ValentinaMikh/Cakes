@@ -1,0 +1,10 @@
+
+#additions .giftpair article{border-radius:0;overflow:visible}
+#additions .giftpair .giftPhoto{border-radius:16px;object-fit:cover;object-position:center;display:block;width:100%;height:100%;min-height:0;}
+#additions .giftpair article{align-items:stretch}
+#additions .giftpair article>div{min-width:0}
+#additions .seasonAll{margin:32px 0 0}
+html[data-spacing="new"] #additions .seasonAll{margin:48px 0 0}
+.storygrid a{border-bottom:0!important}
+.craft-facts article{border-top:0!important}
+@media(max-width:600px){#additions .giftpair .giftPhoto{height:auto;aspect-ratio:1;}}

@@ -1,0 +1,16 @@
+/* Give the calendar illustration more room in the wishes section. */
+@media (min-width: 761px) {
+  html body #how .wrap {
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1.25fr);
+  }
+  html body #how .how-calendar {
+    max-height: 520px !important;
+  }
+}
+@media (max-width: 760px) {
+  html body #how .how-calendar {
+    width: min(100%, 520px) !important;
+    max-width: 100% !important;
+    max-height: none !important;
+  }
+}

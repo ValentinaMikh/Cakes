@@ -1,0 +1,2 @@
+/* Remove separators in and after the craft section. */
+.patisserie,.patisserie .craft-facts article,.patisserie + .tasting{border-top:0!important;border-bottom:0!important;}

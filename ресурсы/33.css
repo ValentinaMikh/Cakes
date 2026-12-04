@@ -1,0 +1,12 @@
+
+/* Editorial gift cards: centered vertical pair, square photography. */
+html[data-site-design=editorial] #additions .giftpair{grid-template-columns:repeat(2,minmax(0,1fr));width:calc((100% - 16px)*2/3);max-width:100%;margin-inline:auto;gap:16px!important;align-items:stretch}
+html[data-site-design=editorial] #additions .giftpair article{display:flex;flex-direction:column;align-items:stretch;border:1px solid var(--line);border-radius:0!important;overflow:hidden;background:#fff}
+html[data-site-design=editorial] #additions .giftpair .giftPhoto{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:0!important;flex:none}
+html[data-site-design=editorial] #additions .giftpair article>div{flex:1;justify-content:flex-start;text-align:center;padding:24px 16px!important}
+html[data-site-design=editorial] #additions .giftpair h3{margin:0 0 16px}
+html[data-site-design=editorial] #additions .giftpair .card-actions{padding-top:16px}
+html[data-site-design=editorial] body :is(#home,#constructor-page) img{border-radius:0!important}
+html[data-site-design=editorial] body #home :is(.taste-photo-frame,.seasonCard,.giftpair article,.constructor-banner-photo,.productPhoto,.craft-frame,.storyPhoto){border-radius:0!important}
+@media(max-width:900px){html[data-site-design=editorial] #additions .giftpair{width:100%}}
+@media(max-width:590px){html[data-site-design=editorial] #additions .giftpair{grid-template-columns:1fr;max-width:420px;gap:24px!important}}

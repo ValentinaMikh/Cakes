@@ -1,0 +1,12 @@
+/* Salon hero: keep both photographs and optional video inside the right-hand window. */
+html[data-site-design=salon] body #home>.hero{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);gap:0;align-items:stretch;background:var(--campaign);color:#fff;padding:28px var(--page) 72px}
+html[data-site-design=salon] body #home>.hero>.hero-copy{grid-column:1;grid-row:1;position:relative;width:100%;min-width:0;background:var(--campaign)!important;isolation:isolate;z-index:1}
+html[data-site-design=salon] body #home>.hero>.hero-copy h1{margin-right:0!important}
+html[data-site-design=salon] body #home>.hero>.main-photo{grid-column:2;grid-row:1;position:relative;inset:auto;left:auto;top:auto;width:100%;height:auto;min-width:0;min-height:670px;z-index:0;align-self:stretch;overflow:hidden;border-radius:50% 50% 3px 3px}
+html[data-site-design=salon] body #home>.hero>.main-photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 52%}
+@media(max-width:1000px){html[data-site-design=salon] body #home>.hero>.main-photo{min-height:560px}}
+@media(max-width:700px){
+ html[data-site-design=salon] body #home>.hero{display:flex;flex-direction:column;gap:28px;padding:24px 22px 0}
+ html[data-site-design=salon] body #home>.hero>.hero-copy{min-height:0;padding:16px 0 0!important}
+ html[data-site-design=salon] body #home>.hero>.main-photo{height:110vw;min-height:0;max-height:620px;order:0;flex:none;border-radius:48% 48% 2px 2px}
+}

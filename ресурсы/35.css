@@ -1,0 +1,18 @@
+
+/* Optional background video slots, independent of site style. */
+.ng-video-layer{display:none;position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:inherit}
+html[data-video-slots="on"] .ng-video-layer{display:block}
+.ng-video-layer video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+.ng-video-layer.is-playing video{display:block}
+.ng-video-layer:not(.is-playing){background:repeating-linear-gradient(135deg,transparent 0 18px,#ffedb70d 18px 19px);box-shadow:inset 0 0 0 2px #ffedb7aa}
+.ng-video-layer .ng-video-mark{position:absolute;top:16px;right:16px;display:flex;align-items:center;gap:8px;padding:10px 14px;background:#172a22eb;color:#ffedb7;font:500 12px/1.4 Ubuntu,Arial,sans-serif;letter-spacing:.04em;border:1px solid #ffedb780;z-index:2}
+.ng-video-layer.is-playing .ng-video-mark{display:none}
+.ng-video-layer .ng-video-mark svg{width:18px;height:18px;flex:none}
+html[data-video-slots="on"] #home .hero .main-photo{overflow:hidden}
+@media(min-width:761px){html[data-video-slots="on"] #home .hero .main-photo{position:absolute;inset:0;width:100%;height:100%;min-height:0;z-index:-2}}
+@media(max-width:760px){html[data-video-slots="on"] #home .hero .main-photo{overflow:hidden}.ng-video-layer .ng-video-mark{top:8px;right:8px;font-size:11px}}
+#dev-video-options .ng-video-tools{display:grid;gap:10px;margin-top:12px}
+#dev-video-options .ng-video-tools[hidden]{display:none}
+#dev-video-options .ng-video-tools label{display:grid;gap:6px;font-size:12px}
+#dev-video-options input[type=file]{width:100%;font-size:11px;color:inherit}
+#dev-video-options .ng-video-tools small{font-size:11px;line-height:1.4;color:#666}

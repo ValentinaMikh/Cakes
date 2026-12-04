@@ -1,0 +1,13 @@
+
+/* Optional motion layer — independent of other Dev Mode settings. */
+@keyframes ng-sparkle{0%,100%{opacity:.75;transform:scale(1);filter:drop-shadow(0 0 0 transparent)}45%{opacity:1;transform:scale(1.16);filter:drop-shadow(0 0 9px #ffedb7aa)}65%{opacity:.9;transform:scale(.96)}}
+html[data-motion="on"] .ng-sparkle{display:inline-block;transform-origin:center;animation:ng-sparkle 3.2s ease-in-out infinite;}
+html[data-motion="on"] .lights span{animation:ng-sparkle 3.8s ease-in-out infinite;animation-delay:var(--spark-delay,0s)}
+html[data-motion="on"] .ng-reveal{transition:opacity .55s ease,translate .55s cubic-bezier(.2,.7,.2,1)}
+html[data-motion="on"] .ng-reveal:not(.ng-visible){opacity:0;translate:0 20px}
+html[data-motion="on"] :is(main,#constructor-page) :is(button,a.secondary-cta,.storygrid strong){transition:background-color .2s,color .2s,border-color .2s,translate .2s,box-shadow .2s}
+@media(hover:hover){html[data-motion="on"] :is(main,#constructor-page) :is(.secondary-cta,.ctas button,.more,.cp-order):not(:disabled):hover{translate:0 -2px}html[data-motion="on"] .catalogcard:hover .productPhoto img{transform:scale(1.035)}html[data-motion="on"] .giftpair article:hover img{scale:1.025}html[data-motion="on"] .giftpair img{transition:scale .3s ease}html[data-motion="on"] .storygrid a:hover img{scale:1.035}html[data-motion="on"] .storygrid img{transition:scale .35s ease}}
+html[data-motion="on"] :is(main,#constructor-page) button:not(:disabled):active{translate:0 1px}
+html[data-motion="off"] *,html[data-motion="off"] *::before,html[data-motion="off"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html[data-motion="off"] :is(.productPhoto,.storyPhoto,.seasonPhoto):hover img{transform:none!important;scale:none!important}
+@media(prefers-reduced-motion:reduce){html[data-motion="on"] *,html[data-motion="on"] *::before,html[data-motion="on"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html[data-motion="on"] .ng-reveal:not(.ng-visible){opacity:1;translate:none}html[data-motion="on"] :is(main,#constructor-page) :is(button,a,img):hover{translate:none!important;scale:none!important}}

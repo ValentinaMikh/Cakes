@@ -1,0 +1,52 @@
+/* An inset image has its own visible radius; checks are anchored to the image. */
+#constructor-page[data-variant] #cv-app .cv-image{position:relative;display:block;padding:0!important;overflow:hidden;border-radius:var(--cv-radius);flex-shrink:0;line-height:0}
+#constructor-page[data-variant] #cv-app .cv-image>img{display:block;width:100%;height:100%;margin:0;object-fit:cover;border-radius:inherit}
+#constructor-page[data-variant] #cv-app .cv-design>.cv-image{width:calc(100% - 8px);margin:4px;aspect-ratio:1.15}
+#constructor-page[data-variant] #cv-app .cv-gallery-photo>.cv-image{width:calc(100% - 8px);margin:4px;aspect-ratio:1.05}
+#constructor-page[data-variant] #cv-app .cv-base>.cv-image{width:66px;height:66px}
+#constructor-page[data-variant] #cv-app .cv-taste .cv-base>.cv-image{width:112px;height:112px}
+html[data-site-design=current] #constructor-page[data-variant] #cv-app .cv-image{border-radius:calc(var(--cv-image-parent-radius,var(--cv-radius)) * .9)}
+html[data-site-design=current] #constructor-page[data-variant] #cv-app :is(.cv-design,.cv-gallery-photo)>.cv-image{--cv-inset:calc(var(--cv-control-radius) * .1);width:calc(100% - var(--cv-inset) * 2);margin:var(--cv-inset)}
+html[data-site-design=current] #constructor-page[data-variant] #cv-app .cv-photo{padding:calc(var(--cv-radius) * .1)}
+html[data-site-design=current] #constructor-page[data-variant] #cv-app .cv-photo>img{border-radius:calc(var(--cv-radius) * .9)}
+html[data-site-design=current] #constructor-page[data-variant] #cv-app .cv-preview-thumbs>button{padding:calc(var(--cv-control-radius) * .1);padding-right:12px}
+html[data-site-design] #constructor-page[data-variant] #cv-app :is(.cv-design,.cv-base,.cv-gallery-photo)[aria-pressed=true]::after{content:none!important}
+#constructor-page[data-variant] #cv-app .cv-image>.cv-check{display:grid;width:28px;height:28px;position:absolute;top:8px;right:8px;padding:0;border-radius:50%;place-items:center;background:var(--campaign);color:#fff;font:700 18px/1 Arial,sans-serif;box-shadow:0 0 0 2px #fff;pointer-events:none}
+#constructor-page[data-variant] #cv-app .cv-base .cv-image>.cv-check{width:22px;height:22px;top:4px;right:4px;font-size:14px}
+html[data-site-design] body #constructor-page[data-variant] #cv-app :is(button,a,input,[tabindex]):focus-visible{outline:2px solid var(--campaign);outline-offset:3px;box-shadow:0 0 0 3px #fff!important}
+#constructor-page[data-variant] #cv-app .cv-summary :is(button,a):focus-visible{outline-color:#fff;box-shadow:0 0 0 3px var(--campaign)!important}
+#constructor-page[data-variant] #cv-app .cv-utilities{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}
+#constructor-page[data-variant] #cv-app .cv-utilities .cv-text-button{margin:0 0 0 auto;white-space:nowrap;font-size:12px}
+#constructor-page[data-variant] #cv-app .cv-notice{font-size:13px;line-height:1.5;color:var(--muted)}
+#constructor-page[data-variant] #cv-app .cv-mobile-summary{display:none}
+.cv-confirm{background:var(--paper);color:var(--ink);border:0;border-radius:16px;width:min(560px,calc(100vw - 32px));padding:28px;max-height:85dvh;overflow:auto;font:14px/1.6 Ubuntu,Arial,sans-serif}
+.cv-confirm::backdrop{background:#172a2266}
+html body .cv-confirm h2{font:400 28px/1.2 var(--dev-heading-font,Georgia,serif)!important;margin:0 0 18px;color:var(--campaign)}
+.cv-confirm p{margin:0 0 20px}
+.cv-confirm fieldset{margin:0 0 24px;padding:0;border:0}
+.cv-confirm legend{font:500 16px/1.4 Ubuntu,Arial,sans-serif;margin-bottom:12px}
+.cv-confirm label{display:flex;align-items:center;gap:12px;padding:12px 0;cursor:pointer}
+.cv-confirm input{accent-color:var(--campaign);width:18px;height:18px;flex-shrink:0}
+.cv-confirm-actions{display:flex;flex-direction:column;gap:12px}
+.cv-confirm button{font:400 14px/1.5 Ubuntu,Arial,sans-serif;padding:12px 20px;min-height:44px;border:1px solid var(--campaign);border-radius:24px;cursor:pointer;background:#fff;color:var(--campaign)}
+.cv-confirm .cv-order{background:var(--campaign);color:#fff}
+.cv-confirm :is(button,input):focus-visible{outline:2px solid var(--campaign);outline-offset:3px;box-shadow:0 0 0 3px #fff}
+body.cv-modal-open{overflow:hidden}
+#constructor-page[data-variant] #cv-app dialog.cv-drawer{margin:0;max-width:none;max-height:none;color:var(--ink);border:0;border-left:1px solid var(--cv-border)}
+#constructor-page[data-variant] #cv-app dialog.cv-drawer::backdrop{background:#172a2266}
+@media(max-width:700px){
+ #constructor-page[data-variant]{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
+ #constructor-page[data-variant] #cv-app .cv-taste .cv-base>.cv-image{width:88px;height:88px}
+ #constructor-page[data-variant] #cv-app .cv-mobile-summary{display:flex;position:fixed;inset:auto 0 0;z-index:25;align-items:center;gap:12px;background:var(--paper);border-top:1px solid var(--cv-border);padding:12px 16px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px #172a2210}
+ #constructor-page[data-variant] #cv-app .cv-mobile-price{display:flex;flex-direction:column;gap:4px;margin-right:auto}
+ #constructor-page[data-variant] #cv-app .cv-mobile-price small{font-size:11px;color:var(--muted)}
+ #constructor-page[data-variant] #cv-app .cv-mobile-price strong{font-size:18px;color:var(--campaign);white-space:nowrap}
+ #constructor-page[data-variant] #cv-app .cv-mobile-summary .cv-text-button{margin:0;padding:8px;font-size:12px}
+ #constructor-page[data-variant] #cv-app .cv-mobile-summary .cv-order{padding:12px 16px;font-size:13px}
+ #constructor-page[data-variant][data-drawer-open=true] #cv-app .cv-mobile-summary{display:none}
+ #constructor-page[data-variant] #cv-app dialog.cv-drawer{inset:64px 0 0;width:100%;height:calc(100dvh - 64px);padding-bottom:calc(28px + env(safe-area-inset-bottom));overflow-y:auto}
+ #constructor-page[data-variant] #cv-app dialog.cv-drawer .cv-summary{position:sticky;bottom:0;z-index:2}
+ #constructor-page[data-variant] #cv-app[data-variant=table]>.cv-summary,#constructor-page[data-variant] #cv-app[data-variant=gallery]>.cv-summary{position:static}
+ #constructor-page[data-variant] #cv-app .cv-utilities{align-items:flex-start}
+}
+@media(prefers-reduced-motion:reduce){.cv-confirm *,#constructor-page[data-variant] #cv-app dialog.cv-drawer{animation:none!important;transition:none!important}}

@@ -1,0 +1,4 @@
+
+html[data-site-design=french] #home .patisserie.wrap{--craft-section-space:clamp(64px,7vw,112px);padding-top:var(--craft-section-space)!important}
+html[data-site-design=french] #home .patisserie .craft-intro{margin-bottom:0!important}
+html[data-site-design=french] #home .patisserie .craft-spread{margin-top:var(--craft-section-space)!important}

@@ -1,0 +1,71 @@
+/* Salon hero borrows the Modern Classic composition, keeping the Salon typography and palette. */
+html[data-site-design=salon] body #home>.hero{display:block;position:relative;isolation:isolate;min-height:clamp(480px,65vh,760px);padding:0;background:var(--campaign);overflow:hidden}
+html[data-site-design=salon] body #home>.hero::before{content:'';display:block!important;position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#172a22 0%,#172a22 25%,#172a22ef 38%,#172a2280 55%,#172a2200 78%)}
+html[data-site-design=salon] body #home>.hero>.hero-copy{display:flex;position:relative;grid-column:auto;grid-row:auto;width:46%;min-height:inherit;padding:64px 32px 64px var(--page)!important;background:none!important;z-index:1}
+html[data-site-design=salon] body #home>.hero>.hero-copy h1{font-size:clamp(48px,6vw,84px)!important;margin:24px 0!important}
+html[data-site-design=salon] body #home>.hero>.main-photo{grid-column:auto;grid-row:auto;position:absolute;inset:0 0 0 24%;width:76%;height:100%;min-height:0;z-index:-2}
+html[data-site-design=salon] body #home>.hero>.main-photo>img{object-position:center 54%}
+/* The tasting section uses the Editorial/Paris Minimalism arrangement. */
+html[data-site-design=salon] body #home>.tasting{max-width:none;padding-inline:0!important;text-align:center;border:0}
+html[data-site-design=salon] body #home>.tasting>h2{max-width:none;margin-inline:auto;padding-inline:24px}
+html[data-site-design=salon] body #home>.tasting>.over{padding-inline:24px}
+html[data-site-design=salon] body #home>.tasting .tasting-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:48px;align-items:start}
+html[data-site-design=salon] body #home>.tasting .taste:nth-child(2){margin-top:0}
+html[data-site-design=salon] body #home>.tasting .taste-photo-frame{height:clamp(260px,34vw,650px)}
+html[data-site-design=salon] body #home>.tasting .taste>span{text-align:center;padding:0 16px}
+/* Default craft arrangement from Alpine, with the original Salon arrangement available in Dev Mode. */
+html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie{display:grid;grid-template-columns:1fr 2fr;column-gap:6vw;background:var(--ground);max-width:none}
+html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie>.over{grid-column:1;grid-row:1}
+html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie>h2{grid-column:1;grid-row:2;align-self:start;margin:16px 0 32px!important;font-size:clamp(30px,3vw,44px)!important}
+html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie>.craft-intro{grid-column:1;grid-row:3;align-self:start;font-size:14px!important;margin:0!important}
+html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie .craft-spread{grid-column:2;grid-row:1/5;display:flex;flex-direction:column;align-items:stretch;gap:36px}
+html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie .craft-frame{min-height:0;aspect-ratio:1.65}
+html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie .craft-facts{grid-template-columns:1fr 1fr;padding:0;gap:32px}
+html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie .craft-facts article{padding:0;border:0}
+html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie .craft-facts h3{font-size:20px!important;margin:0 0 14px}
+html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie .craft-facts p{font-size:13px!important}
+#dev-craft-layout>p{font-size:12px;color:#4f4f4f;margin:8px 0 16px}
+/* Two constructor structures, both beginning with filling. */
+#constructor-page[data-variant] #cv-app .cv-atelier-media{position:sticky;top:88px;min-width:0}
+#constructor-page[data-variant] #cv-app .cv-atelier-media .cv-summary{flex-wrap:wrap}
+#constructor-page[data-variant] #cv-app .cv-atelier-media .cv-summary .cv-order{width:100%}
+#constructor-page[data-variant] #cv-app .cv-visuals{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+#constructor-page[data-variant] #cv-app .cv-visuals:not([data-view=both]){grid-template-columns:1fr}
+#constructor-page[data-variant] #cv-app .cv-visual{margin:0;min-width:0;min-height:0;position:relative;display:block}
+#constructor-page[data-variant] #cv-app .cv-visual .cv-photo{aspect-ratio:1;min-height:0}
+#constructor-page[data-variant] #cv-app .cv-visual>figcaption{position:static;background:transparent;margin:12px 0 0;padding:0;font:400 13px/1.5 Ubuntu,Arial,sans-serif;color:var(--muted)}
+#constructor-page[data-variant] #cv-app .cv-preview-thumbs{display:flex;gap:10px;overflow-x:auto;max-width:100%;padding:4px;margin-top:20px;align-items:stretch;scrollbar-width:thin}
+#constructor-page[data-variant] #cv-app .cv-preview-thumbs button{flex:0 0 auto;max-width:200px;min-height:56px;padding:6px 12px 6px 6px;gap:10px}
+#constructor-page[data-variant] #cv-app .cv-preview-thumbs button[aria-pressed=true]{box-shadow:inset 0 -2px 0 var(--campaign)}
+#constructor-page[data-variant] #cv-app .cv-preview-thumbs button img{width:48px;height:48px;flex-shrink:0}
+#constructor-page[data-variant] #cv-app .cv-preview-thumbs button span{font-size:12px;line-height:1.4}
+#constructor-page[data-variant] #cv-app .cv-preview-thumbs button[data-cv-focus="photo:both"]{padding:10px 14px;max-width:125px}
+#constructor-page[data-variant] #cv-app .cv-controls .cv-base-grid{grid-template-columns:1fr}
+#constructor-page[data-variant] #cv-app .cv-base-copy>span{font-size:13px;line-height:1.6;color:var(--muted)}
+#constructor-page[data-variant] #cv-app .cv-controls .cv-base>.cv-image{width:96px;height:96px}
+#constructor-page[data-variant] #cv-app .cv-controls .cv-decor-host{margin-top:36px}
+#constructor-page[data-variant] #cv-app .cv-controls #decor .decor-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}
+#constructor-page[data-variant] #cv-app .cv-table>.cv-preview{max-width:1000px}
+#constructor-page[data-variant] #cv-app .cv-table .cv-base-grid{grid-template-columns:1fr 1fr}
+@media(max-width:1000px){html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie{display:block}html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie>.craft-intro{margin:0 0 36px!important}html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie .craft-spread{margin-top:32px}}
+@media(max-width:800px){html[data-site-design=salon] body #home>.tasting .tasting-grid{grid-template-columns:1fr 1fr}html[data-site-design=salon] body #home>.tasting .taste:first-child{grid-column:1/-1}html[data-site-design=salon] body #home>.tasting .taste-photo-frame{height:230px}}
+@media(max-width:700px){
+ html[data-site-design=salon] body #home>.hero{display:flex;flex-direction:column;min-height:0;gap:0;padding:0}
+ html[data-site-design=salon] body #home>.hero::before{display:none!important}
+ html[data-site-design=salon] body #home>.hero>.hero-copy{width:100%;padding:32px 24px!important;min-height:0;background:var(--campaign)!important}
+ html[data-site-design=salon] body #home>.hero>.main-photo{position:relative;inset:auto;width:100%;height:68vw;min-height:0;max-height:none;z-index:0;order:-1}
+ html[data-site-design=salon] body #home>.hero>.hero-copy h1{font-size:clamp(38px,9vw,62px)!important}
+ html[data-site-design=salon][data-craft-layout=alpine] body #home>.patisserie .craft-facts{grid-template-columns:1fr}
+ #constructor-page[data-variant] #cv-app .cv-atelier-media{position:static}
+ #constructor-page[data-variant] #cv-app .cv-visuals{gap:10px}
+ #constructor-page[data-variant] #cv-app .cv-table .cv-base-grid{grid-template-columns:1fr}
+ #constructor-page[data-variant] #cv-app .cv-controls .cv-base>.cv-image{width:80px;height:80px}
+}
+/* Preview choices wrap at every viewport size; there is no horizontal rail. */
+html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-preview-thumbs{display:flex;flex-wrap:wrap;width:100%;max-width:100%;gap:10px;overflow:visible}
+html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-preview-thumbs button{flex:0 1 auto;min-width:0;max-width:100%;width:auto;white-space:normal}
+html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-preview-thumbs button span{min-width:0;overflow-wrap:anywhere;white-space:normal}
+@media(max-width:700px){
+ html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-preview-thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-preview-thumbs button,html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-preview-thumbs button[data-cv-focus="photo:both"]{width:100%;max-width:none}
+}

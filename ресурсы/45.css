@@ -1,0 +1,112 @@
+/* The site theme skins all five constructor structures without replacing their state. */
+html[data-site-design=current] #constructor-page[data-variant]{--cv-surface:#fff;--cv-card:#fff;--cv-selection:#f4f8eb;--cv-border:#e3e4e4;--cv-radius:16px;--cv-control-radius:24px;--cv-panel-radius:24px;--cv-space:24px;--cv-section-space:32px;--cv-display:var(--dev-heading-font,Ubuntu,Arial,sans-serif);--cv-title-size:clamp(30px,3.8vw,56px);--cv-title-leading:1.12;--cv-title-align:left;--cv-card-align:left;--cv-heading-weight:500;--cv-card-type:Ubuntu,Arial,sans-serif;--cv-card-size:20px;--cv-body-size:14px;--cv-content-width:1280px;--cv-summary-bg:var(--ground);--cv-summary-ink:var(--campaign);--cv-summary-muted:var(--muted);--cv-summary-action:var(--campaign);--cv-summary-action-ink:#fff}
+html[data-site-design=editorial] #constructor-page[data-variant]{--cv-surface:#fff;--cv-card:#fff;--cv-selection:#f4f5f2;--cv-border:#e3e4e4;--cv-radius:0px;--cv-control-radius:0px;--cv-panel-radius:0px;--cv-space:16px;--cv-section-space:48px;--cv-display:var(--dev-heading-font,Georgia,serif);--cv-title-size:clamp(28px,3vw,42px);--cv-title-leading:1.12;--cv-title-align:center;--cv-card-align:center;--cv-heading-weight:400;--cv-card-type:var(--dev-heading-font,Georgia,serif);--cv-card-size:20px;--cv-body-size:14px;--cv-content-width:1200px;--cv-summary-bg:#fff;--cv-summary-ink:var(--campaign);--cv-summary-muted:var(--muted);--cv-summary-action:var(--campaign);--cv-summary-action-ink:#fff}
+html[data-site-design=french] #constructor-page[data-variant]{--cv-surface:#fff;--cv-card:#fff;--cv-selection:#f4f5f2;--cv-border:#e3e4e4;--cv-radius:0px;--cv-control-radius:24px;--cv-panel-radius:0px;--cv-space:24px;--cv-section-space:48px;--cv-display:var(--dev-heading-font,Georgia,serif);--cv-title-size:clamp(28px,3.1vw,44px);--cv-title-leading:1.12;--cv-title-align:center;--cv-card-align:center;--cv-heading-weight:400;--cv-card-type:var(--dev-heading-font,Georgia,serif);--cv-card-size:20px;--cv-body-size:14px;--cv-content-width:1320px;--cv-summary-bg:var(--campaign);--cv-summary-ink:#fff;--cv-summary-muted:#fff;--cv-summary-action:var(--gold);--cv-summary-action-ink:var(--campaign)}
+html[data-site-design=balance] #constructor-page[data-variant]{--cv-surface:#fff;--cv-card:#fff;--cv-selection:var(--ground);--cv-border:#e3e4e4;--cv-radius:8px;--cv-control-radius:24px;--cv-panel-radius:8px;--cv-space:20px;--cv-section-space:32px;--cv-display:var(--dev-heading-font,Georgia,serif);--cv-title-size:clamp(32px,3.5vw,50px);--cv-title-leading:1.08;--cv-title-align:left;--cv-card-align:left;--cv-heading-weight:400;--cv-card-type:var(--dev-heading-font,Georgia,serif);--cv-card-size:22px;--cv-body-size:15px;--cv-content-width:1360px;--cv-summary-bg:var(--ground);--cv-summary-ink:var(--campaign);--cv-summary-muted:var(--muted);--cv-summary-action:var(--campaign);--cv-summary-action-ink:#fff}
+html[data-site-design=salon] #constructor-page[data-variant]{--cv-surface:#fff;--cv-card:#fff;--cv-selection:var(--ground);--cv-border:#e3e4e4;--cv-radius:3px;--cv-control-radius:2px;--cv-panel-radius:3px;--cv-space:28px;--cv-section-space:48px;--cv-display:var(--dev-heading-font,Georgia,serif);--cv-title-size:clamp(32px,4vw,60px);--cv-title-leading:1.12;--cv-title-align:left;--cv-card-align:left;--cv-heading-weight:400;--cv-card-type:var(--dev-heading-font,Georgia,serif);--cv-card-size:23px;--cv-body-size:14px;--cv-content-width:1480px;--cv-summary-bg:var(--campaign);--cv-summary-ink:#fff;--cv-summary-muted:#fff;--cv-summary-action:var(--gold);--cv-summary-action-ink:var(--campaign)}
+html[data-site-design=alpine] #constructor-page[data-variant]{--cv-surface:#fff;--cv-card:#fff;--cv-selection:var(--ground);--cv-border:#e3e4e4;--cv-radius:2px;--cv-control-radius:2px;--cv-panel-radius:2px;--cv-space:18px;--cv-section-space:36px;--cv-display:var(--dev-heading-font,Arial,Helvetica,sans-serif);--cv-title-size:clamp(30px,3.5vw,52px);--cv-title-leading:1.08;--cv-title-align:left;--cv-card-align:left;--cv-heading-weight:400;--cv-card-type:var(--dev-heading-font,Arial,Helvetica,sans-serif);--cv-card-size:20px;--cv-body-size:14px;--cv-content-width:1480px;--cv-summary-bg:var(--ground);--cv-summary-ink:var(--campaign);--cv-summary-muted:var(--muted);--cv-summary-action:var(--campaign);--cv-summary-action-ink:#fff}
+#constructor-page[data-variant]{background:var(--cv-surface);transition:background-color .2s ease}
+#constructor-page[data-variant] #cv-app{max-width:var(--cv-content-width)}
+html[data-site-design] body #constructor-page[data-variant] #cv-app h2{font-family:var(--cv-display)!important;font-size:var(--cv-title-size)!important;font-weight:var(--cv-heading-weight)!important;line-height:var(--cv-title-leading)!important}
+html[data-site-design] body #constructor-page[data-variant] #cv-app h3{font-family:var(--cv-card-type)!important;font-size:var(--cv-card-size)!important;font-weight:var(--cv-heading-weight)!important;line-height:1.3!important}
+#constructor-page[data-variant] #cv-app .cv-heading{text-align:var(--cv-title-align);margin-bottom:var(--cv-section-space)}
+#constructor-page[data-variant] #cv-app .cv-heading p{font-size:var(--cv-body-size)}
+#constructor-page[data-variant] #cv-app :is(.cv-design-grid,.cv-base-grid,.cv-gallery-track){gap:var(--cv-space)}
+#constructor-page[data-variant] #cv-app :is(.cv-design-picker,.cv-base-picker){margin-bottom:var(--cv-section-space)}
+#constructor-page[data-variant] #cv-app :is(.cv-photo,.cv-design,.cv-base,.cv-gallery-photo,.cv-preview-thumbs button,#decor .productPhoto){border-radius:var(--cv-radius)}
+#constructor-page[data-variant] #cv-app :is(.cv-design,.cv-base){background:var(--cv-card);border-color:var(--cv-border)}
+#constructor-page[data-variant] #cv-app .cv-design{text-align:var(--cv-card-align)}
+#constructor-page[data-variant] #cv-app .cv-design>span{font-size:var(--cv-body-size)}
+#constructor-page[data-variant] #cv-app :is(.cv-design,.cv-base)[aria-pressed=true]{background:var(--cv-selection);border-color:var(--campaign)}
+#constructor-page[data-variant] #cv-app :is(.cv-button,.cv-order,.cv-drawer-close,.cv-text-button,.cv-preview-thumbs button,#decor .addDecor,#decor .filterrow button,#decor #basket button){border-radius:var(--cv-control-radius)}
+#constructor-page[data-variant] #cv-app .cv-summary{background:var(--cv-summary-bg);color:var(--cv-summary-ink);padding:24px;border:1px solid var(--cv-border);border-radius:var(--cv-panel-radius);gap:20px}
+#constructor-page[data-variant] #cv-app .cv-summary :is(.cv-summary-copy strong,.cv-total strong){color:var(--cv-summary-ink)}
+#constructor-page[data-variant] #cv-app .cv-summary :is(.cv-summary-copy span,.cv-summary-copy small,.cv-total span){color:var(--cv-summary-muted)}
+#constructor-page[data-variant] #cv-app .cv-summary .cv-order{background:var(--cv-summary-action);color:var(--cv-summary-action-ink);border-color:var(--cv-summary-action)}
+#constructor-page[data-variant] #cv-app .cv-summary .cv-order:hover{filter:brightness(.96)}
+#constructor-page[data-variant] #cv-app .cv-summary .cv-order:focus-visible{outline-color:var(--brand)}
+#constructor-page[data-variant] #cv-app .cv-drawer{background:var(--cv-surface);border-color:var(--cv-border)}
+#constructor-page[data-variant] #cv-app .cv-tabs{margin-bottom:var(--cv-space)}
+#constructor-page[data-variant] #cv-app .cv-tabs button{border-radius:0}
+#constructor-page[data-variant] #cv-app .cv-steps{gap:var(--cv-space);margin-bottom:var(--cv-section-space)}
+#constructor-page[data-variant] #cv-app .cv-steps button{border-radius:var(--cv-control-radius)}
+#constructor-page[data-variant] #cv-app #decor .decor-grid{gap:32px var(--cv-space)}
+html[data-site-design] body #constructor-page[data-variant] #cv-app #decor .productInfo h3{font-family:var(--cv-card-type)!important;font-size:18px!important;line-height:1.3!important}
+html[data-site-design] body #constructor-page[data-variant] #cv-app #decor .sectionhead h2{font-family:var(--cv-display)!important;font-size:clamp(26px,2.4vw,36px)!important}
+/* Current: the same soft containers and rounded controls as the landing. */
+html[data-site-design=current] #constructor-page[data-variant] #cv-app .cv-base{padding:16px}
+html[data-site-design=current] #constructor-page[data-variant] #cv-app .cv-base img{border-radius:12px}
+html[data-site-design=current] #constructor-page[data-variant] #cv-app :is(.cv-design,.cv-base)[aria-pressed=true]{border-color:var(--brand)}
+html[data-site-design=current] #constructor-page[data-variant] #cv-app .cv-drawer{box-shadow:-8px 0 32px #172a221a}
+/* Editorial: centered captions, square photography, deliberate whitespace. */
+html[data-site-design=editorial] #constructor-page[data-variant] #cv-app .cv-heading p{margin-inline:auto}
+html[data-site-design=editorial] #constructor-page[data-variant] #cv-app .cv-design :is(span,small){width:100%}
+html[data-site-design=editorial] #constructor-page[data-variant] #cv-app .cv-gallery-card{text-align:center}
+html[data-site-design=editorial] #constructor-page[data-variant] #cv-app .cv-summary{border-inline:0;box-shadow:none}
+html[data-site-design=editorial] #constructor-page[data-variant] #cv-app .cv-drawer{box-shadow:none}
+/* French atelier: quiet image choices with a dark order panel and gold action. */
+html[data-site-design=french] #constructor-page[data-variant] #cv-app .cv-heading p{margin-inline:auto}
+html[data-site-design=french] #constructor-page[data-variant] #cv-app .cv-design{border-color:transparent}
+html[data-site-design=french] #constructor-page[data-variant] #cv-app .cv-design[aria-pressed=true]{border-color:var(--campaign);background:#fff}
+html[data-site-design=french] #constructor-page[data-variant] #cv-app .cv-design :is(span,small){width:100%}
+html[data-site-design=french] #constructor-page[data-variant] #cv-app .cv-summary{border-color:var(--campaign)}
+html[data-site-design=french] #constructor-page[data-variant] #cv-app .cv-gallery-card{text-align:center}
+/* Modern classic: moderate rounding and a subtle selected surface. */
+html[data-site-design=balance] #constructor-page[data-variant] #cv-app .cv-base img{border-radius:8px}
+html[data-site-design=balance] #constructor-page[data-variant] #cv-app .cv-drawer{box-shadow:-8px 0 32px #172a2214}
+/* Paris salon: the arched display window echoes its hero photograph. */
+html[data-site-design=salon] #constructor-page[data-variant] #cv-app .cv-photo{border-radius:48% 48% 3px 3px}
+html[data-site-design=salon] #constructor-page[data-variant] #cv-app .cv-summary{border-color:var(--campaign)}
+html[data-site-design=salon] #constructor-page[data-variant] #cv-app .cv-design{border-color:transparent}
+html[data-site-design=salon] #constructor-page[data-variant] #cv-app .cv-design[aria-pressed=true]{border-color:var(--campaign)}
+/* Alpine gallery: restrained typography and flat, precise control shapes. */
+html[data-site-design=alpine] #constructor-page[data-variant] #cv-app .cv-heading h2{letter-spacing:-.055em}
+html[data-site-design=alpine] #constructor-page[data-variant] #cv-app .cv-design{border-color:transparent}
+html[data-site-design=alpine] #constructor-page[data-variant] #cv-app .cv-design[aria-pressed=true]{border-color:var(--campaign)}
+html[data-site-design=alpine] #constructor-page[data-variant] #cv-app .cv-summary{border:0;box-shadow:none}
+html[data-site-design=alpine] #constructor-page[data-variant] #cv-app .cv-drawer{box-shadow:none}
+@media(max-width:700px){
+ #constructor-page[data-variant]{--cv-space:12px;--cv-section-space:28px}
+ html[data-site-design] #constructor-page[data-variant]{--cv-space:12px;--cv-section-space:28px;--cv-title-size:32px}
+ #constructor-page[data-variant] #cv-app .cv-summary{padding:18px 16px;gap:14px}
+ #constructor-page[data-variant] #cv-app .cv-steps{gap:6px}
+ #constructor-page[data-variant] #cv-app .cv-steps button{border-radius:min(var(--cv-control-radius),12px)}
+ html[data-site-design] body #constructor-page[data-variant] #cv-app h3{font-size:19px!important}
+ html[data-site-design] body #constructor-page[data-variant] #cv-app #decor .productInfo h3{font-size:16px!important}
+}
+/* Current theme: uniform rounded buttons, with nested photos at 90% of the parent radius. */
+html[data-site-design=current] #constructor-page[data-variant] #cv-app :is(.cv-photo,.cv-design,.cv-base,.cv-gallery-photo,.cv-preview-thumbs button,.productPhoto){--cv-image-parent-radius:var(--cv-radius)}
+html[data-site-design=current] #constructor-page[data-variant] #cv-app button{--cv-image-parent-radius:var(--cv-control-radius);border-radius:var(--cv-control-radius)}
+html[data-site-design=current] #constructor-page[data-variant] #cv-app :is(.cv-photo,.cv-design,.cv-base,.cv-gallery-photo,.cv-preview-thumbs button,.productPhoto)>img{border-radius:calc(var(--cv-image-parent-radius) * .9)}
+/* Tabs remain rectangular across every constructor and landing theme. */
+html[data-site-design] #constructor-page[data-variant] #cv-app .cv-tabs button[role=tab],html[data-site-design] #constructor-page .cp-tabs button{border-radius:0}
+
+/* Design choices show only their photograph and name, without an outer stroke. */
+html[data-site-design] #constructor-page[data-variant] #cv-app :is(.cv-design,.cv-gallery-photo),html[data-site-design] #designs button{border:0!important;box-shadow:none!important}
+html[data-site-design] #constructor-page[data-variant] #cv-app .cv-design[aria-pressed=true],html[data-site-design] #constructor-page[data-variant] #cv-app .cv-gallery-card.is-selected{background:var(--ground)}
+html[data-site-design] #designs .designMeta{display:none!important}
+
+/* Segmented navigation stays square in every state, overriding the generic button radius. */
+html[data-site-design] #constructor-page[data-variant] #cv-app .cv-tabs,
+html[data-site-design] #constructor-page[data-variant] #cv-app .cv-tabs *,
+html[data-site-design] #constructor-page .cp-tabs,
+html[data-site-design] #constructor-page .cp-tabs *,
+html[data-site-design] #constructor-page[data-variant] #cv-app .cv-tabs::before,
+html[data-site-design] #constructor-page[data-variant] #cv-app .cv-tabs::after,
+html[data-site-design] #constructor-page[data-variant] #cv-app .cv-tabs *::before,
+html[data-site-design] #constructor-page[data-variant] #cv-app .cv-tabs *::after,
+html[data-site-design] #constructor-page .cp-tabs::before,
+html[data-site-design] #constructor-page .cp-tabs::after,
+html[data-site-design] #constructor-page .cp-tabs *::before,
+html[data-site-design] #constructor-page .cp-tabs *::after{border-radius:0!important}
+/* Selected cards use a checkmark instead of changing their surface or border. */
+html[data-site-design] #constructor-page[data-variant] #cv-app :is(.cv-design,.cv-base){position:relative}
+html[data-site-design] #constructor-page[data-variant] #cv-app :is(.cv-design,.cv-base)[aria-pressed=true]{background:var(--cv-card)!important}
+html[data-site-design] #constructor-page[data-variant] #cv-app .cv-base[aria-pressed=true]{border:1px solid var(--cv-border)!important}
+html[data-site-design] #constructor-page[data-variant] #cv-app .cv-gallery-card.is-selected{background:transparent!important}
+html[data-site-design] #constructor-page[data-variant] #cv-app .cv-gallery-photo{position:relative}
+html[data-site-design] #designs button{position:relative}
+html[data-site-design] #designs button[aria-pressed=true]{background:#fff!important}
+html[data-site-design] #designs button[aria-pressed=true] span::before{content:none}
+html[data-site-design] #constructor-page[data-variant] #cv-app :is(.cv-design,.cv-base,.cv-gallery-photo)[aria-pressed=true]::after,
+html[data-site-design] #designs button[aria-pressed=true]::after{content:'✓';position:absolute;top:10px;right:10px;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:var(--campaign);color:#fff;font:700 18px/1 Arial,sans-serif;box-shadow:0 0 0 2px #fff;pointer-events:none;z-index:2}

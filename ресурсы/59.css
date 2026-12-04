@@ -1,0 +1,18 @@
+/* Preview controls use a filled selected state, without a bottom indicator. */
+html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-preview-thumbs button{box-shadow:none!important;text-decoration:none}
+html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-preview-thumbs button[aria-pressed=true]{background:var(--campaign);color:#fff;border-color:transparent!important;box-shadow:none!important}
+html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-preview-thumbs button[aria-pressed=true] span{color:inherit}
+html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-preview-thumbs button:focus-visible{outline:2px solid var(--campaign);outline-offset:3px;box-shadow:0 0 0 3px #fff!important}
+/* 60% of the previous main preview width; thumbnail controls retain their full layout. */
+html[data-site-design] body #constructor-page[data-variant=table] #cv-app .cv-table>.cv-preview>.cv-visuals{width:60%;max-width:600px;margin-inline:auto}
+html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-visual>figcaption{text-align:center}
+@media(max-width:700px){html[data-site-design] body #constructor-page[data-variant=table] #cv-app .cv-table>.cv-preview>.cv-visuals{width:100%}}
+/* Double the summary's existing left inset while preserving all other padding. */
+html[data-site-design=salon] body #constructor-page[data-variant] #cv-app .cv-summary{padding-left:48px!important}
+@media(max-width:700px){html[data-site-design=salon] body #constructor-page[data-variant] #cv-app .cv-summary{padding-left:32px!important}}
+@layer balance-radius-system {html[data-site-design=balance] body #constructor-page[data-variant] #cv-app .cv-summary{padding-left:32px!important}}
+html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-utilities button[data-cv-focus="reset-draft"]{padding-left:24px}
+html[data-site-design] body #constructor-page[data-variant] #cv-app .cv-summary{border:0!important}
+#constructor-page #cp-close{display:none!important}
+#constructor-page #cp-back{display:inline-flex;align-items:center;gap:8px}
+#constructor-page #cp-back svg{width:20px;height:20px;flex-shrink:0;display:block}

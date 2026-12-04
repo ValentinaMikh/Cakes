@@ -1,0 +1,5 @@
+/* Center only the introductory text group, keeping the craft content layout intact. */
+html[data-site-design=balance] body #home>.patisserie>.over,
+html[data-site-design=balance] body #home>.patisserie>#craft-heading,
+html[data-site-design=balance] body #home>.patisserie>.craft-intro{text-align:center;margin-left:auto!important;margin-right:auto!important}
+html[data-site-design=balance] body #home>.patisserie>.over{width:100%}

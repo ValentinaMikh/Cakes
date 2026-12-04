@@ -1,0 +1,8 @@
+
+#additions .giftpair article>div{display:flex;flex-direction:column;justify-content:center;min-width:0}
+#additions .giftpair .card-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;margin-top:auto;flex-wrap:wrap}
+#additions .giftpair .card-actions a{margin:0;flex-shrink:0}
+#additions .giftpair .card-actions .purchaseMeta{margin:0 0 0 auto;display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:0;flex-shrink:0}
+#additions .giftpair .purchaseMeta strong{font:700 18px/1.4 Ubuntu,Arial,sans-serif;color:var(--campaign)}
+#additions .giftpair .purchaseMeta small{font:400 12px/1.4 Ubuntu,Arial,sans-serif;letter-spacing:normal;color:var(--muted)}
+#additions .seasonAll,html[data-spacing="new"] #additions .seasonAll{display:flex;margin-inline:auto;max-width:100%}

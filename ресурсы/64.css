@@ -1,0 +1,19 @@
+/* Paris Salon uses the supplied seasonal calendar at a 25% larger visual scale. */
+@media (min-width: 761px) {
+  html[data-site-design="salon"] body #how .wrap {
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1.35fr);
+  }
+  html[data-site-design="salon"] body #how .how-calendar {
+    transform: scale(1.16);
+    transform-origin: center;
+  }
+}
+@media (max-width: 760px) {
+  html[data-site-design="salon"] body #how .wrap {
+    overflow: hidden;
+  }
+  html[data-site-design="salon"] body #how .how-calendar {
+    transform: scale(1.25);
+    transform-origin: center;
+  }
+}

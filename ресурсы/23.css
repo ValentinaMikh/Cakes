@@ -1,0 +1,13 @@
+
+#atelier #constructor-entry{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;gap:0;margin:0;background:#172a22;color:white;border-radius:24px;overflow:hidden}
+#atelier #constructor-entry[hidden]{display:none!important}
+#atelier .constructor-banner-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:64px;min-width:0}
+#atelier .constructor-banner-copy .over{color:#ffedb7}
+#atelier .constructor-banner-copy h2{color:white;max-width:none;text-wrap:balance;margin-bottom:0!important}
+#atelier .constructor-banner-copy p{color:white;font:400 16px/1.4 Ubuntu,Arial,sans-serif;margin:24px 0 32px}
+#atelier #open-constructor{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#ffedb7;color:#172a22;min-height:48px;padding:12px 24px;border-radius:999px;font:500 14px/1.4 Ubuntu,Arial,sans-serif}
+#atelier #open-constructor:hover{background:#fff4d1}
+#atelier .constructor-banner-photo{min-height:360px;position:relative;overflow:hidden}
+#atelier .constructor-banner-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:900px){#atelier .constructor-banner-copy{padding:32px}#atelier .constructor-banner-photo{min-height:300px}}
+@media(max-width:640px){#atelier #constructor-entry{grid-template-columns:1fr;border-radius:16px}#atelier .constructor-banner-copy{padding:32px 24px}#atelier .constructor-banner-copy p br{display:none}#atelier .constructor-banner-photo{min-height:0;aspect-ratio:4/3}}

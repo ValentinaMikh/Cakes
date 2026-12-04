@@ -1,0 +1,3 @@
+html[data-site-design=balance][data-filter-layout=dropdown] body #collection #ng-filter-layout{justify-content:center}
+html[data-site-design=balance] body #collection .shelf-bar,
+html[data-site-design=balance] body #collection #cakeFilters{justify-content:center}

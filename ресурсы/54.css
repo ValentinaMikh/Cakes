@@ -1,0 +1,70 @@
+/* Modern Classic radius scale. All independent radii and insets use the 8px grid.
+   Nested radius = max(0, outer radius - inset); shared image paint inherits its clip. */
+@layer balance-radius-system {
+ html[data-site-design=balance]{--r-0:0px !important;--r-8:8px !important;--r-16:16px !important;--r-24:24px !important;--r-32:32px !important;--r-40:40px !important;--r-48:48px !important;--r-56:56px !important}
+ html[data-site-design=balance] *,html[data-site-design=balance] *::before,html[data-site-design=balance] *::after{border-radius:var(--r-0)!important}
+ html[data-site-design=balance] #constructor-page[data-variant]{--cv-radius:var(--r-32) !important;--cv-control-radius:var(--r-24) !important;--cv-panel-radius:var(--r-40) !important;--cv-image-parent-radius:var(--r-32) !important}
+ /* Large panels: 56; inset 8 gives 48, inset 16 gives 40. */
+ html[data-site-design=balance] #home :is(.hero,#constructor-entry,.builder,#gifts,#how){--r-outer:var(--r-56) !important;border-radius:var(--r-outer)!important;overflow:hidden !important}
+ html[data-site-design=balance] #home>.hero>.main-photo{--r-inset:var(--r-8) !important;position:absolute !important;inset:var(--r-inset) var(--r-inset) var(--r-inset) 24% !important;width:auto !important;height:auto !important;min-height:0 !important;border-radius:max(0px,calc(var(--r-56) - var(--r-inset)))!important;overflow:hidden !important}
+ html[data-site-design=balance] #home>.hero>.main-photo>img{border-radius:inherit!important}
+ html[data-site-design=balance] #home #constructor-entry{padding:var(--r-16) !important;gap:var(--r-16) !important}
+ html[data-site-design=balance] #home #constructor-entry .constructor-banner-photo{border-radius:max(0px,calc(var(--r-56) - var(--r-16)))!important;overflow:hidden !important}
+ html[data-site-design=balance] #home .builder{padding:var(--r-16) !important;gap:var(--r-16) !important}
+ html[data-site-design=balance] #home .builder>figure{border-radius:max(0px,calc(var(--r-56) - var(--r-16)))!important;overflow:hidden !important}
+ html[data-site-design=balance] #home .builder>figure>img{border-radius:inherit!important}
+ /* Standalone photography: 32. The image shares its containing crop. */
+ html[data-site-design=balance] :is(.productPhoto,.taste-photo-frame,.craft-frame,.storyPhoto,.workshot){border-radius:var(--r-32)!important;overflow:hidden !important}
+ html[data-site-design=balance] :is(.productPhoto,.taste-photo-frame,.craft-frame,.storyPhoto)>img{border-radius:inherit!important}
+ html[data-site-design=balance] #home :is(.seasonCard,.giftpair article){--r-outer:var(--r-40) !important;--r-inset:var(--r-16) !important;border-radius:var(--r-outer)!important;padding:var(--r-inset) !important;overflow:hidden !important}
+ html[data-site-design=balance] #home .seasonCard>.productPhoto,html[data-site-design=balance] #home .giftpair article>.giftPhoto{border-radius:max(0px,calc(var(--r-40) - var(--r-16)))!important}
+ /* Filled and outline actions share 24. Navigation tabs remain square. */
+ html[data-site-design=balance] :is(.ctas button,.button,.wine,.secondary-cta,.more,.addDecor,.productLink,.seasonAll,.storygrid strong,#basket button,.chips button,.cp-order,.cv-order,.cv-button,.cv-text-button,.cv-drawer-close){border-radius:var(--r-24)!important}
+ html[data-site-design=balance] :is(.ng-dd-trigger,.catalog-filling-switch){border-radius:var(--r-24)!important}
+ html[data-site-design=balance] .catalog-filling-switch .fill-thumb{border-radius:var(--r-16)!important}
+ html[data-site-design=balance] .catalog-filling-switch .fill-thumb img{border-radius:inherit!important}
+ html[data-site-design=balance] .catalog-filling-switch .is-all .fill-title{border-radius:var(--r-16)!important}
+ /* Large image preview: 48 outside, 8 inset, 40 inside. */
+ html[data-site-design=balance] #cv-app .cv-photo{border-radius:var(--r-48)!important;padding:var(--r-8) !important;overflow:hidden !important}
+ html[data-site-design=balance] #cv-app .cv-photo>img{border-radius:max(0px,calc(var(--r-48) - var(--r-8)))!important}
+ /* Design tile: 32 outside, 8 inset, 24 inside. */
+ html[data-site-design=balance] #cv-app .cv-design{border-radius:var(--r-32)!important}
+ html[data-site-design=balance] #cv-app .cv-design>.cv-image{width:calc(100% - var(--r-8) * 2) !important;margin:var(--r-8) !important;border-radius:max(0px,calc(var(--r-32) - var(--r-8)))!important}
+ /* Filling tile: 32 outside, 16 padding, 16 for its photograph. */
+ html[data-site-design=balance] #cv-app .cv-base{border-radius:var(--r-32)!important;padding:var(--r-16) !important}
+ html[data-site-design=balance] #cv-app .cv-base>.cv-image{border-radius:max(0px,calc(var(--r-32) - var(--r-16)))!important}
+ html[data-site-design=balance] #cv-app .cv-image>img{border-radius:inherit!important}
+ /* Thumbnail controls: 24 outside, 8 padding, 16 for the image. */
+ html[data-site-design=balance] #cv-app .cv-preview-thumbs button{border-radius:var(--r-24)!important;padding:var(--r-8) !important}
+ html[data-site-design=balance] #cv-app .cv-preview-thumbs button img{border-radius:max(0px,calc(var(--r-24) - var(--r-8)))!important}
+ /* Summary: 40 outside, 16 padding, 24 for nested actions. */
+ html[data-site-design=balance] #cv-app .cv-summary{border-radius:var(--r-40)!important;padding:var(--r-16) !important}
+ html[data-site-design=balance] #cv-app .cv-summary .cv-order{border-radius:max(0px,calc(var(--r-40) - var(--r-16)))!important}
+ html[data-site-design=balance] #cv-app .cv-check{border-radius:var(--r-8)!important}
+ /* Product details: 56 outside, 16 inset, 40 for the photograph. */
+ html[data-site-design=balance] #detail{border-radius:var(--r-56)!important;padding:var(--r-16) !important;overflow:auto !important}
+ html[data-site-design=balance] #detail>img{border-radius:max(0px,calc(var(--r-56) - var(--r-16)))!important}
+ html[data-site-design=balance] #detail .dialogcopy{padding:var(--r-24) !important}
+ html[data-site-design=balance] #closeDialog{border-radius:var(--r-16)!important}
+ html[data-site-design=balance] .cv-confirm{border-radius:var(--r-40)!important;padding:var(--r-24) !important}
+ html[data-site-design=balance] .cv-confirm button{border-radius:max(0px,calc(var(--r-40) - var(--r-24)))!important}
+ html[data-site-design=balance] :is(.cv-tabs,.cp-tabs),html[data-site-design=balance] :is(.cv-tabs,.cp-tabs) button{border-radius:var(--r-0)!important}
+ @media(max-width:700px){
+  html[data-site-design=balance] #home>.hero>.main-photo{position:relative !important;inset:auto !important;margin:var(--r-8) var(--r-8) 0 !important;width:calc(100% - var(--r-8) * 2) !important;height:68vw !important;min-height:0 !important;flex-shrink:0 !important}
+  html[data-site-design=balance] #home #constructor-entry{padding:var(--r-16) !important}
+  html[data-site-design=balance] #cv-app .cv-summary{padding:var(--r-16) !important}
+ }
+}
+/* Tab navigation is exempt from rounded action controls, including hover and pseudo-elements. */
+@layer balance-radius-system {
+ html[data-site-design] body #constructor-page #cv-app :is(.cv-tabs,[role=tablist]),
+ html[data-site-design] body #constructor-page #cv-app :is(.cv-tabs,[role=tablist]) *,
+ html[data-site-design] body #constructor-page #cv-app :is(.cv-tabs,[role=tablist])::before,
+ html[data-site-design] body #constructor-page #cv-app :is(.cv-tabs,[role=tablist])::after,
+ html[data-site-design] body #constructor-page #cv-app :is(.cv-tabs,[role=tablist]) *::before,
+ html[data-site-design] body #constructor-page #cv-app :is(.cv-tabs,[role=tablist]) *::after,
+ html[data-site-design] body #constructor-page #cp-tabs,
+ html[data-site-design] body #constructor-page #cp-tabs *,
+ html[data-site-design] body #constructor-page #cp-tabs *::before,
+ html[data-site-design] body #constructor-page #cp-tabs *::after{border-radius:0!important;border-top-left-radius:0!important;border-top-right-radius:0!important;border-bottom-left-radius:0!important;border-bottom-right-radius:0!important;border-start-start-radius:0!important;border-start-end-radius:0!important;border-end-start-radius:0!important;border-end-end-radius:0!important}
+}

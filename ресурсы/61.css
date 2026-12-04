@@ -1,0 +1,7 @@
+/* An eased opacity ramp avoids a visible shoulder between the copy and photograph. */
+html:is([data-site-design=salon],[data-site-design=balance]) body #home>.hero::before{background:linear-gradient(90deg,rgba(23,42,34,1) 0%,rgba(23,42,34,1) 12%,rgba(23,42,34,.985) 20%,rgba(23,42,34,.95) 28%,rgba(23,42,34,.88) 36%,rgba(23,42,34,.77) 44%,rgba(23,42,34,.63) 52%,rgba(23,42,34,.47) 60%,rgba(23,42,34,.31) 68%,rgba(23,42,34,.17) 76%,rgba(23,42,34,.07) 84%,rgba(23,42,34,.02) 92%,rgba(23,42,34,0) 100%)}
+/* Fade the inset media edge itself so no vertical seam can show through the overlay. */
+@media(min-width:701px){
+ html:is([data-site-design=salon],[data-site-design=balance]) body #home>.hero>.main-photo{-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.03) 3%,rgba(0,0,0,.16) 7%,rgba(0,0,0,.4) 12%,rgba(0,0,0,.72) 18%,rgba(0,0,0,.93) 24%,#000 30%);mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.03) 3%,rgba(0,0,0,.16) 7%,rgba(0,0,0,.4) 12%,rgba(0,0,0,.72) 18%,rgba(0,0,0,.93) 24%,#000 30%)}
+ html:is([data-site-design=salon],[data-site-design=balance]) body #home>.hero>.hero-copy{background:none!important}
+}

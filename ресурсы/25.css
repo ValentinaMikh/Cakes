@@ -1,0 +1,23 @@
+
+#constructor-page[data-style=brand]{padding:80px 24px 64px;--cp-section-gap:64px}
+#constructor-page[data-style=brand] .cp-inner{max-width:1440px}
+#constructor-page[data-style=brand] .cp-top{gap:48px}
+#constructor-page[data-style=brand] .cp-title{font:500 64px/.8 var(--dev-heading-font,Georgia,serif)!important;margin:0 0 24px!important}
+#constructor-page[data-style=brand] .cp-price{font:700 24px/1.2 Ubuntu,Arial,sans-serif;margin:0 0 32px}
+#constructor-page[data-style=brand] :is(#cp-design,label[for=cp-design],#cp-thumbs){display:none!important}
+#constructor-page[data-style=brand] .cp-label{margin:0 0 8px}
+#constructor-page[data-style=brand] .cp-bases{gap:8px;margin:0 0 32px}
+#constructor-page[data-style=brand] #cp-weight{margin:0 0 8px;color:#4f4f4f}
+#constructor-page[data-style=brand] .cp-order{padding:8px 24px;min-height:48px}
+#constructor-page[data-style=brand] .cp-tabs{margin-top:var(--cp-section-gap)}
+#constructor-page[data-style=brand] .cp-description{padding-top:24px}
+#constructor-page[data-style=brand] #decor{padding:var(--cp-section-gap) 0 0}
+#constructor-page[data-style=brand] #decor .sectionhead{margin-bottom:24px}
+#constructor-page[data-style=brand] #decor .sectionhead h2{font:500 64px/.8 var(--dev-heading-font,Georgia,serif)!important}
+#constructor-page[data-style=brand] #decor .decor-grid{gap:40px var(--grid)}
+#constructor-page[data-style=brand] #decor .purchaseMeta{margin:0!important}
+#constructor-page[data-style=brand] #cp-back{display:inline-flex;align-items:center;gap:8px;font:500 14px/1.4 Ubuntu,Arial,sans-serif}
+#constructor-page[data-style=brand] #cp-back svg{width:20px;height:20px}
+html[data-spacing=new] #constructor-page[data-style=brand]{--cp-section-gap:80px}
+html[data-spacing=new] #constructor-page[data-style=brand] #decor .decor-grid{gap:48px 16px}
+@media(max-width:700px){#constructor-page[data-style=brand]{padding:72px 16px 40px;--cp-section-gap:48px}#constructor-page[data-style=brand] .cp-top{gap:24px}#constructor-page[data-style=brand] .cp-title,#constructor-page[data-style=brand] #decor .sectionhead h2{font-size:36px!important;line-height:1!important}#constructor-page[data-style=brand] #decor .decor-grid,html[data-spacing=new] #constructor-page[data-style=brand] #decor .decor-grid{gap:32px 16px}}

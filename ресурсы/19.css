@@ -1,0 +1,8 @@
+/* Match the decor-grid spacing in both Dev Mode variants. */
+#additions {--season-col-gap:var(--grid);--season-row-gap:40px}
+#additions .seasonProducts,#additions .giftpair{column-gap:var(--season-col-gap);row-gap:var(--season-row-gap)}
+#additions .giftpair{margin-top:var(--season-row-gap)}
+html[data-spacing="new"] #additions{--season-col-gap:16px;--season-row-gap:48px}
+@media(max-width:800px){#additions{--season-row-gap:32px}}
+@media(max-width:590px){#additions{--season-col-gap:16px;--season-row-gap:40px}}
+@media(max-width:600px){html[data-spacing="new"] #additions{--season-row-gap:32px}}

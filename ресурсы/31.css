@@ -1,0 +1,62 @@
+
+/* Editorial alternate composition; existing palette and font choices remain intact. */
+html[data-site-design=editorial] body{font-size:14px;line-height:1.55}
+html[data-site-design=editorial] :is(#home,#constructor-page) :is(img,figure,.productPhoto,.taste,.craft-frame,.storyPhoto,.giftPhoto,.catalogcard,.builder,.catalog-filling-switch,.design-rail button,#constructor-entry,.cp-gallery,.cp-base span){border-radius:0!important;box-shadow:none!important}
+html[data-site-design=editorial] #home h1{font-size:clamp(38px,4.2vw,64px)!important;line-height:1.04!important;letter-spacing:normal!important}
+html[data-site-design=editorial] #home h2{font-size:clamp(27px,3vw,42px)!important;line-height:1.12!important;letter-spacing:normal!important}
+html[data-site-design=editorial] #home h3{font-size:20px!important;line-height:1.25!important}
+html[data-site-design=editorial] #home :is(p,.flavour,.hero-copy>p,.hero h1 small){font-size:14px!important;line-height:1.55!important}
+html[data-site-design=editorial] #home .over{font-size:11px!important;letter-spacing:.15em!important}
+html[data-site-design=editorial] #home .wrap{padding-block:clamp(72px,8vw,128px)!important}
+html[data-site-design=editorial] #home .hero{display:flex;align-items:flex-end;justify-content:center;min-height:clamp(560px,75vh,880px);padding:48px 24px;isolation:isolate}
+html[data-site-design=editorial] #home .main-photo{position:absolute;inset:0;width:100%;height:100%;z-index:-2;min-height:0}
+html[data-site-design=editorial] #home .main-photo img{object-fit:cover;object-position:center 52%}
+html[data-site-design=editorial] #home .hero:before{display:block;z-index:-1;background:linear-gradient(0deg,#172a22e8 0%,#172a2270 36%,transparent 75%)}
+html[data-site-design=editorial] #home .hero-copy{width:min(100%,620px);min-height:0;padding:24px!important;background:none;align-items:center;text-align:center}
+html[data-site-design=editorial] #home .hero-copy p{max-width:52ch;margin-inline:auto}
+html[data-site-design=editorial] #home .hero-copy .ctas{justify-content:center;gap:12px}
+html[data-site-design=editorial] #home .hero h1 br{display:none}
+html[data-site-design=editorial] #home .hero h1 em:before{content:' '}
+html[data-site-design=editorial] #home .hero h1 em{font-size:1em}
+html[data-site-design=editorial] #home :is(.sectionhead,.patisserie,.tasting,.stories){text-align:center}
+html[data-site-design=editorial] #home .sectionhead{display:flex;flex-direction:column;align-items:center;gap:0;margin-bottom:48px!important}
+html[data-site-design=editorial] #home :is(.sectionhead>p,.craft-intro){max-width:62ch;margin-inline:auto!important}
+html[data-site-design=editorial] #home .patisserie{max-width:none;padding-inline:0}
+html[data-site-design=editorial] #home .patisserie> :is(h2,.over,.craft-intro){padding-inline:24px}
+html[data-site-design=editorial] #home .craft-spread{grid-template-columns:1fr 1fr;gap:0;margin-top:64px;text-align:left;align-items:stretch}
+html[data-site-design=editorial] #home .craft-frame{min-height:clamp(480px,52vw,820px);aspect-ratio:auto}
+html[data-site-design=editorial] #home .craft-facts{align-self:center;padding:clamp(36px,6vw,104px);gap:32px}
+html[data-site-design=editorial] #home .tasting{max-width:none;padding-inline:0}
+html[data-site-design=editorial] #home .tasting-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:48px}
+html[data-site-design=editorial] #home .taste{min-height:clamp(260px,34vw,650px)}
+html[data-site-design=editorial] #home .taste span{font-size:22px;left:24px;bottom:24px}
+html[data-site-design=editorial] #home :is(#collection,#additions>.wrap,#decor){max-width:1200px}
+html[data-site-design=editorial] #home .shelf-bar{justify-content:center}
+html[data-site-design=editorial] #home #cakeFilters{justify-content:center}
+html[data-site-design=editorial] #home :is(#cards,.seasonProducts,.decor-grid){gap:48px 16px!important}
+html[data-site-design=editorial] #home .catalogcard{border:1px solid var(--line);overflow:hidden}
+html[data-site-design=editorial] #home .catalogcard .productInfo{padding:24px 16px!important;align-items:center;text-align:center}
+html[data-site-design=editorial] #home .catalogcard .card-actions{width:100%;margin-top:auto;padding-top:16px}
+html[data-site-design=editorial] #home .catalogcard h3{margin-top:0}
+html[data-site-design=editorial] #home #atelier>.wrap{max-width:none;padding-inline:0}
+html[data-site-design=editorial] #home #atelier .sectionhead,html[data-site-design=editorial] #home #atelier .design-picker{padding-inline:var(--page)}
+html[data-site-design=editorial] #home #atelier #constructor-entry{grid-template-columns:1fr 1fr;min-height:clamp(480px,48vw,760px);aspect-ratio:auto}
+html[data-site-design=editorial] #home #atelier .constructor-banner-copy{padding:clamp(32px,8vw,120px);align-items:center;text-align:center}
+html[data-site-design=editorial] #home #atelier .constructor-banner-photo{min-height:0;border-radius:0!important}
+html[data-site-design=editorial] #home #atelier .constructor-banner-photo img{width:100%;height:100%;object-fit:contain;object-position:center bottom;transform:none}
+html[data-site-design=editorial] #home #gifts .wrap{text-align:center}
+html[data-site-design=editorial] #home #gifts .duo{max-width:1000px;margin:48px auto 0;gap:64px}
+html[data-site-design=editorial] #home #gifts .duo p{margin-inline:auto}
+html[data-site-design=editorial] #home .stories{max-width:none;padding-inline:0}
+html[data-site-design=editorial] #home .storygrid{gap:4px;margin-top:48px}
+html[data-site-design=editorial] #home .storygrid img{height:clamp(240px,36vw,620px)}
+html[data-site-design=editorial] #home .storygrid a div{padding:32px 24px 48px}
+html[data-site-design=editorial] #home .storygrid p{margin-inline:auto}
+html[data-site-design=editorial] #home #how .wrap{max-width:none;grid-template-columns:1fr 1fr;padding:48px max(24px,6vw)!important;min-height:480px;gap:48px}
+html[data-site-design=editorial] #home #how .how-copy{text-align:center}
+html[data-site-design=editorial] #home #how p{margin-inline:auto}
+html[data-site-design=editorial] #home #how .how-calendar{max-height:520px;justify-self:center}
+html[data-site-design=editorial] body>header nav a{font-size:12px;letter-spacing:.04em}
+html[data-site-design=editorial] body>header img{width:130px}
+@media(max-width:800px){html[data-site-design=editorial] #home .craft-spread,html[data-site-design=editorial] #home #atelier #constructor-entry,html[data-site-design=editorial] #home #how .wrap{grid-template-columns:1fr}html[data-site-design=editorial] #home .craft-frame{min-height:0;aspect-ratio:1.3}html[data-site-design=editorial] #home .craft-facts{padding:40px 24px}html[data-site-design=editorial] #home #atelier .constructor-banner-photo{min-height:320px;aspect-ratio:1.2}html[data-site-design=editorial] #home .hero{min-height:580px}html[data-site-design=editorial] #home .tasting-grid{grid-template-columns:1fr 1fr}html[data-site-design=editorial] #home .taste:first-child{grid-column:1/-1}html[data-site-design=editorial] #home .taste{min-height:230px}html[data-site-design=editorial] #home #how .how-calendar{max-height:340px}}
+@media(max-width:590px){html[data-site-design=editorial] #home .wrap{padding-block:56px!important}html[data-site-design=editorial] #home .hero{min-height:620px;padding:24px 12px}html[data-site-design=editorial] #home .hero-copy{padding:16px!important}html[data-site-design=editorial] #home :is(#cards,.seasonProducts,.decor-grid){gap:24px 8px!important}html[data-site-design=editorial] #home .catalogcard .productInfo{padding:16px 8px!important}html[data-site-design=editorial] #home .catalogcard h3{font-size:17px!important}html[data-site-design=editorial] #home .storygrid{grid-template-columns:1fr}html[data-site-design=editorial] #home #gifts .duo{gap:32px}html[data-site-design=editorial] #home .sectionhead{margin-bottom:32px!important}}

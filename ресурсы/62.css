@@ -1,0 +1,10 @@
+/* Enlarge the cake image in the landing-page constructor invitation. */
+html body #atelier .constructor-banner-photo img {
+  transform: scale(1.14);
+  transform-origin: center;
+}
+@media (max-width: 640px) {
+  html body #atelier .constructor-banner-photo img {
+    transform: scale(1.08);
+  }
+}
